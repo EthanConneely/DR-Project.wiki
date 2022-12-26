@@ -17,3 +17,11 @@ Shows the editor for writing out your notes.
 - Editable background banner image
 - Editable text area for note content
 
+The back button in the top left will let you return to the home page.
+
+# New Note page
+
+![image](https://user-images.githubusercontent.com/14964651/209491716-efb017f7-cf4c-4530-bb09-016fa86186be.png)
+
+This page is shown right after you press the new page button.  
+It generates with a random emoji and a default banner.  
